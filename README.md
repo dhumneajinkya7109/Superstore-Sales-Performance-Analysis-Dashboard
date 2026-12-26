@@ -33,6 +33,8 @@ An interactive Power BI dashboard that analyses sales and profitability across 5
 ## 🛠️ Tools Used
 
 - **Power BI Desktop** for data modelling and visualization
+- <img width="931" height="526" alt="image" src="https://github.com/user-attachments/assets/5cdfb151-e1c1-45a9-b1b8-f896fef88af9" />
+
 - **DAX** for KPI measures
 
 ## 📁 Dataset
